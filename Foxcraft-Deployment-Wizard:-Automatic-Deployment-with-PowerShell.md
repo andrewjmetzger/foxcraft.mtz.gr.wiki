@@ -1,0 +1,1 @@
+Foxcraft can be automatically deployed with `foxcraft-deployment-wizard.ps1` on systems with access to a PowerShell environment. To do so, update `configure-fdw.ps1
